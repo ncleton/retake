@@ -14,7 +14,7 @@
     "dist:win": "electron-builder --win nsis --x64 --publish never"
   },
   "dependencies": {
-    "fflate": "^0.8.3"
+    "fflate": "^0.8.4"
   },
   "build": {
     "appId": "org.cleton.retake",
